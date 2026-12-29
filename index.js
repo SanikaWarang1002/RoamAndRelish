@@ -45,8 +45,11 @@ app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/follows", followRouter);
 
 
-app.listen(PORT, ()=>{console.log(`Server is running on PORT: ${PORT}`)})
+// app.listen(PORT, ()=>{console.log(`Server is running on PORT: ${PORT}`)})
 
-mongoose.connect("mongodb://127.0.0.1:27017/feeds-project")
-.then(()=>{console.log("Connected to Mongo DB")})
-.catch(err=> {console.error("Something went wrong while connecting to MongoDB")})
+mongoose.connect(process.env.MONGODB_URI)
+.then(()=>{console.log("Connected to MongoDB Atlas");
+  app.listen(PORT, ()=>{console.log(`Server is running on PORT: ${PORT}`)});
+})
+.catch((err)=> {console.error("Something went wrong while connecting to MongoDB", err.message);
+  process.exit(1);})
