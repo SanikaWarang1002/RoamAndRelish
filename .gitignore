@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+Frontend/.env
+Frontend/.env.*
+
+# Uploaded files
+uploads/
+
+# Build files
+Frontend/dist/
+
+# Logs
+*.log
