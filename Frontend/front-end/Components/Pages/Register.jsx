@@ -67,7 +67,7 @@ const Register = () => {
     try {
       setLoading(true);
 
-      await axios.post("http://localhost:8002/api/v1/auth/register", {
+      await axios.post("https://roamandrelish-backend.onrender.com/api/v1/auth/register", {
         username,
         email,
         phone,

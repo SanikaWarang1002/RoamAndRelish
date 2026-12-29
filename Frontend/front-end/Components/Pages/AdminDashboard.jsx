@@ -16,7 +16,7 @@ import {
   HiOutlineX,
 } from "react-icons/hi";
 
-const API_URL = "http://localhost:8002/api/v1";
+const API_URL = "https://roamandrelish-backend.onrender.com/api/v1";
 
 const AdminDashboard = () => {
   const navigate = useNavigate();

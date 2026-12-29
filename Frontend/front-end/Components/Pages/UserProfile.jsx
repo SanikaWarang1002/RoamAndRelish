@@ -2,7 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
 
-const API_URL = "http://localhost:8002";
+const API_URL = "https://roamandrelish-backend.onrender.com";
 
 const UserProfile = () => {
   const { username } = useParams();

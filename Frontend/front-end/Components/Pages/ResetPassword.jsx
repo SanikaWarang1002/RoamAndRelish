@@ -48,7 +48,7 @@ const ResetPassword = () => {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:8002/api/v1/auth/reset-password",
+        "https://roamandrelish-backend.onrender.com/api/v1/auth/reset-password",
         { token, newPassword }
       );
 

@@ -48,7 +48,7 @@ const CreatePost = () => {
       setLoading(true);
 
       await axios.post(
-        "http://localhost:8002/api/v1/posts",
+        "https://roamandrelish-backend.onrender.com/api/v1/posts",
         formData,
         {
           headers: {

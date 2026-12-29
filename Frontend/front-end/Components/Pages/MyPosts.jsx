@@ -3,7 +3,7 @@ import axios from "axios";
 import { HiOutlineDotsVertical } from "react-icons/hi";
 import { FiEdit2, FiTrash2, FiMapPin, FiCalendar } from "react-icons/fi";
 
-const API_URL = "http://localhost:8002";
+const API_URL = "https://roamandrelish-backend.onrender.com";
 
 const MyPosts = () => {
   const [posts, setPosts] = useState([]);

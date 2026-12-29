@@ -34,7 +34,7 @@ const Login = () => {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:8002/api/v1/auth/login",
+        "https://roamandrelish-backend.onrender.com/api/v1/auth/login",
         {
           username: username.trim(),
           password,

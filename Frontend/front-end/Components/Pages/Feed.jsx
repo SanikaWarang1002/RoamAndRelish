@@ -3,7 +3,7 @@ import { useNavigate, NavLink,Link } from "react-router-dom";
 import axios from "axios";
 import { motion } from "framer-motion";
 
-const API_URL = "http://localhost:8002/api/v1";
+const API_URL = "https://roamandrelish-backend.onrender.com/api/v1";
 
 const Feed = () => {
   const [posts, setPosts] = useState([]);
@@ -78,7 +78,7 @@ const submitComment = async (postId) => {
 
   try {
     const { data } = await axios.post(
-      `http://localhost:8002/api/v1/posts/${postId}/comments`,
+      `https://roamandrelish-backend.onrender.com/api/v1/posts/${postId}/comments`,
       { text },
       {
         headers: {
@@ -126,7 +126,7 @@ const togglePostLike = async (postId) => {
 
   try {
     const { data } = await axios.put(
-      `http://localhost:8002/api/v1/posts/${postId}/like`,
+      `https://roamandrelish-backend.onrender.com/api/v1/posts/${postId}/like`,
       {},
       {
         headers: {
@@ -387,7 +387,7 @@ const togglePostLike = async (postId) => {
                     <div className="relative h-64 overflow-hidden bg-gradient-to-br from-sky-100 to-indigo-100">
                       {post.image ? (
                         <img
-                          src={`http://localhost:8002/uploads/${post.image}`}
+                          src={`https://roamandrelish-backend.onrender.com/uploads/${post.image}`}
                           alt={post.title || "Travel story"}
                           loading="lazy"
                           className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
