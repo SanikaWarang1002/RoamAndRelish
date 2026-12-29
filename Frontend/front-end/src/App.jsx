@@ -9,7 +9,7 @@ import Navbar from "../Components/Global/Navbar";
 import UserDashboard from "../Components/Pages/UserDashboard";
 import MyPosts from "../Components/Pages/MyPosts";
 import Register from "../Components/Pages/Register";
-import ForgotPassword from "../Components/Pages/Forgotpassword";
+import ForgotPassword from "../Components/Pages/ForgotPassword.jsx";
 import ResetPassword from "../Components/Pages/ResetPassword";
 import Home from "../Components/Pages/HomePage";
 import UserProfile from "../Components/Pages/UserProfile";
